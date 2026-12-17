@@ -1,6 +1,6 @@
 # EcoSphere – Environmental Education & Sustainability by Yogesh B Gawali
 
-[![Open Live Demo](https://img.shields.io/badge/Open_Live_Demo-GitHub_Pages-16a34a?style=for-the-badge&logo=github)](https://yogeshbgawali.github.io/ecosphere/)
+[![Open Live Demo](https://img.shields.io/badge/Open_Live_Demo-GitHub_Pages-16a34a?style=for-the-badge&logo=github)](https://yogeshgawali-ghrcemn.github.io/Environmentalstudies/)
 
 **EcoSphere** is a 100% static, offline-capable, client-side educational web application designed to help diploma and undergraduate students, educators, and Eco-Clubs explore environmental science and sustainability through **Understand → Explore → Evaluate** interactive learning experiences.
 
